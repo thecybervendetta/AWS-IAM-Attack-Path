@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuite name="BusinessTests" tests="4" failures="0">
+  <testcase name="IDENTITY-ALLOW" />
+  <testcase name="CONDITION-MISMATCH" />
+  <testcase name="PASSROLE-SERVICE" />
+  <testcase name="PATCH-BUSINESS" />
+</testsuite>

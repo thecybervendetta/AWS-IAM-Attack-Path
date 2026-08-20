@@ -1,0 +1,13 @@
+﻿{
+    "Credentials":  {
+                        "AccessKeyId":  "[REDACTED_SESSION_KEY]",
+                        "SecretAccessKey":  "[REDACTED_SECRET_KEY]",
+                        "SessionToken":  "IQoJb3JpZ2luX2VjEAkaCXVzLWVhc3QtMSJHMEUCIQCDH5tJxk8L0L+F7ax5WVrYFpEUr+o0hPH+ZOQ9OsNQTQIgWK/34UFl4HWG90sD5CiQU92ybpbuSLd5YV1glfKK1zQqpgII0f//////////ARAAGgw1NjYyOTQ1NzU4MjMiDJJ73Hyonvg4mo1ghyr6AQ6JCTVSM4oqZivAb8AbJ5kSnezYVIW3bVzFZh0WcQmXqsZa4VPf5i2TZAGiSSNHPuS+iD4NO2Gq+TuIxJT3h9u58ZjEi4rpbxcTQCTJSIQfsh007zXvxs72qdp6QC4d19Ya4RXrb1ByqKagH28btBXMIKE/TGQrFOWDUGCLoe4OC0m6nALsGMo2V2AREWibMi7cbOuMQ0CAE0MGS1AxqZUzoyaJRwzalRyDfp+GrgsJcwBYdnfQULfgweeGy0NdR1BPCqK7lUMQEDsN/0IuKG1OVMNH8n3qWWB2qSUhwHgDdKpz6fUiwh9c60Tap13v+0lkDz3Kv9WK+EgwobTy0wY6nQGFJWFBEVIZpsQfwWj4xs3f92tzUfaqvZZqFecXunz2IsiWZPth21EwCcPWRWcz4/lEpMsfS/0AmtnhUpvG/gfM07sGwyr6ocZ97VdNhOL6t5QLA6MCgqKWMUnMqiL3JojeENjfWKytA/8r1zyIj0qyybSMtyj9O1XLAfdOsgXveRSZYQNSLXbKXhZGiw13MfXV5z8yimv9pfVHQMmr",
+                        "Expiration":  "2026-08-12T17:06:57+00:00"
+                    },
+    "AssumedRoleUser":  {
+                            "AssumedRoleId":  "AROAYHWOJPLHWHHTX3JNE:attack-session-1",
+                            "Arn":  "arn:aws:sts::[REDACTED_ACCOUNT]:assumed-role/[REDACTED_MARKER]-entry/attack-session-1"
+                        }
+}
+

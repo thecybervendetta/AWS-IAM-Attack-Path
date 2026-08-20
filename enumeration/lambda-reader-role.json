@@ -1,0 +1,38 @@
+﻿{
+    "Role": {
+        "Path": "/",
+        "RoleName": "[REDACTED_MARKER]-lambda-reader",
+        "RoleId": "AROAYHWOJPLHV4RRZ4J7A",
+        "Arn": "arn:aws:iam::[REDACTED_ACCOUNT]:role/[REDACTED_MARKER]-lambda-reader",
+        "CreateDate": "2026-08-12T16:00:48+00:00",
+        "AssumeRolePolicyDocument": {
+            "Version": "2012-10-17",
+            "Statement": [
+                {
+                    "Effect": "Allow",
+                    "Principal": {
+                        "Service": "lambda.amazonaws.com"
+                    },
+                    "Action": "sts:AssumeRole"
+                }
+            ]
+        },
+        "MaxSessionDuration": 3600,
+        "Tags": [
+            {
+                "Key": "Programme",
+                "Value": "NetForge"
+            },
+            {
+                "Key": "Range",
+                "Value": "[REDACTED_MARKER]"
+            },
+            {
+                "Key": "Synthetic",
+                "Value": "true"
+            }
+        ],
+        "RoleLastUsed": {}
+    }
+}
+

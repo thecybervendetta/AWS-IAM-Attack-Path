@@ -1,0 +1,45 @@
+﻿{
+    "FunctionName": "[REDACTED_MARKER]-exfil",
+    "FunctionArn": "arn:aws:lambda:us-east-1:[REDACTED_ACCOUNT]:function:[REDACTED_MARKER]-exfil",
+    "Runtime": "python3.12",
+    "Role": "arn:aws:iam::[REDACTED_ACCOUNT]:role/[REDACTED_MARKER]-lambda-reader",
+    "Handler": "index.handler",
+    "CodeSize": 377,
+    "Description": "",
+    "Timeout": 30,
+    "MemorySize": 128,
+    "LastModified": "2026-08-12T16:09:52.154+0000",
+    "CodeSha256": "/TlI8VcOiroCn+DlXKaNrwvj4n0stnpS/x42JtbVMXo=",
+    "Version": "$LATEST",
+    "Environment": {
+        "Variables": {
+            "TARGET_BUCKET": "netforge-[REDACTED_MARKER]-271d7c92"
+        }
+    },
+    "TracingConfig": {
+        "Mode": "PassThrough"
+    },
+    "RevisionId": "495bf974-4d34-4a4d-a407-860ce13c4d37",
+    "State": "Pending",
+    "StateReason": "The function is being created.",
+    "StateReasonCode": "Creating",
+    "PackageType": "Zip",
+    "Architectures": [
+        "x86_64"
+    ],
+    "EphemeralStorage": {
+        "Size": 512
+    },
+    "SnapStart": {
+        "ApplyOn": "None",
+        "OptimizationStatus": "Off"
+    },
+    "RuntimeVersionConfig": {
+        "RuntimeVersionArn": "arn:aws:lambda:us-east-1::runtime:fb4a5cbb4aeb1909cf946882192e0e708d8756b3a866c3ab89a3cfcfffeca7bc"
+    },
+    "LoggingConfig": {
+        "LogFormat": "Text",
+        "LogGroup": "/aws/lambda/[REDACTED_MARKER]-exfil"
+    }
+}
+

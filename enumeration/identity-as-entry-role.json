@@ -1,0 +1,6 @@
+﻿{
+    "UserId": "AROAYHWOJPLHWHHTX3JNE:attack-session-1",
+    "Account": "[REDACTED_ACCOUNT]",
+    "Arn": "arn:aws:sts::[REDACTED_ACCOUNT]:assumed-role/[REDACTED_MARKER]-entry/attack-session-1"
+}
+

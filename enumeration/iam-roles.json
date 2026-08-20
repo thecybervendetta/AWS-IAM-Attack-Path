@@ -1,0 +1,43 @@
+﻿[
+    {
+        "Path": "/",
+        "RoleName": "[REDACTED_MARKER]-entry",
+        "RoleId": "AROAYHWOJPLHWHHTX3JNE",
+        "Arn": "arn:aws:iam::[REDACTED_ACCOUNT]:role/[REDACTED_MARKER]-entry",
+        "CreateDate": "2026-08-12T16:00:48+00:00",
+        "AssumeRolePolicyDocument": {
+            "Version": "2012-10-17",
+            "Statement": [
+                {
+                    "Effect": "Allow",
+                    "Principal": {
+                        "AWS": "arn:aws:iam::[REDACTED_ACCOUNT]:user/[REDACTED_USER]"
+                    },
+                    "Action": "sts:AssumeRole"
+                }
+            ]
+        },
+        "MaxSessionDuration": 3600
+    },
+    {
+        "Path": "/",
+        "RoleName": "[REDACTED_MARKER]-lambda-reader",
+        "RoleId": "AROAYHWOJPLHV4RRZ4J7A",
+        "Arn": "arn:aws:iam::[REDACTED_ACCOUNT]:role/[REDACTED_MARKER]-lambda-reader",
+        "CreateDate": "2026-08-12T16:00:48+00:00",
+        "AssumeRolePolicyDocument": {
+            "Version": "2012-10-17",
+            "Statement": [
+                {
+                    "Effect": "Allow",
+                    "Principal": {
+                        "Service": "lambda.amazonaws.com"
+                    },
+                    "Action": "sts:AssumeRole"
+                }
+            ]
+        },
+        "MaxSessionDuration": 3600
+    }
+]
+

@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuite name="AttackTests" tests="6" failures="0">
+  <testcase name="IDENTITY-DENY" />
+  <testcase name="BOUNDARY-DENY" />
+  <testcase name="RESOURCE-DENY" />
+  <testcase name="TRUST-DENY" />
+  <testcase name="PASSROLE-WRONG-SERVICE" />
+  <testcase name="PATCH-ATTACK" />
+</testsuite>

@@ -1,0 +1,30 @@
+﻿Apply started (WAT): 2026-08-12 16:51:54
+Apply started (UTC): 2026-08-12 15:51:00
+Teardown deadline (UTC): 2026-08-12 19:51:00
+Teardown deadline (WAT): 2026-08-12 20:51:00
+aws_iam_role.lambda_reader: Creating...
+aws_iam_role.entry: Creating...
+aws_s3_bucket.evidence: Creating...
+aws_iam_role.lambda_reader: Creation complete after 2s [id=[REDACTED_MARKER]-lambda-reader]
+aws_iam_role.entry: Creation complete after 2s [id=[REDACTED_MARKER]-entry]
+aws_iam_role_policy.entry_path: Creating...
+aws_iam_role_policy.entry_path: Creation complete after 0s [id=[REDACTED_MARKER]-entry:terraform-20260812160049569100000001]
+aws_s3_bucket.evidence: Creation complete after 6s [id=netforge-[REDACTED_MARKER]-271d7c92]
+aws_s3_bucket_public_access_block.evidence: Creating...
+aws_s3_object.crown_jewel: Creating...
+aws_s3_bucket_public_access_block.evidence: Creation complete after 1s [id=netforge-[REDACTED_MARKER]-271d7c92]
+aws_s3_object.crown_jewel: Creation complete after 1s [id=synthetic/crown-jewel.txt]
+aws_iam_role_policy.lambda_reader: Creating...
+aws_iam_role_policy.lambda_reader: Creation complete after 1s [id=[REDACTED_MARKER]-lambda-reader:terraform-20260812160055262500000002]
+
+Apply complete! Resources: 7 added, 0 changed, 0 destroyed.
+
+Outputs:
+
+bucket_name = <sensitive>
+entry_role_arn = "arn:aws:iam::[REDACTED_ACCOUNT]:role/[REDACTED_MARKER]-entry"
+execution_role = <sensitive>
+range_prefix = "[REDACTED_MARKER]"
+region = "us-east-1"
+
+

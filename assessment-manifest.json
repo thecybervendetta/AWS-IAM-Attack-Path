@@ -1,0 +1,57 @@
+﻿{
+  "schema_version": "1.0",
+  "project_id": "[REDACTED_ID]",
+  "variant": "V2",
+  "candidate_binding": "[REDACTED_MARKER]",
+  "assigned_pack": {
+    "file_name": "ethical-hacking-stage-7-shared-b1.zip",
+    "sha256": "[REDACTED_ACCOUNT]",
+    "manifest_signature": "[REDACTED_MARKER]",
+    "verified_before_use": true
+  },
+  "commit": "a1be97e1fcfc4eac8724dcb222b6632c",
+  "supported_environment": {
+    "os": "Windows 11",
+    "cpu": "AMD64",
+    "memory_gb": 16,
+    "tool_versions": {
+      "aws_cli": "aws-cli/2.17.20 Python/3.11.9 Windows/10 exe/AMD64",
+      "terraform": "Terraform v1.15.8",
+      "python": "Python 3.11+",
+      "jq": "jq-1.6"
+    }
+  },
+  "commands": {
+    "provision": "terraform -chdir=lab-source init && terraform -chdir=lab-source apply -var-file=terraform.tfvars -auto-approve",
+    "build": "aws sts assume-role --role-arn arn:aws:iam::[REDACTED_ACCOUNT]:role/[REDACTED_MARKER]-entry --role-session-name attack-session-1",
+    "test": "python tests/run_tests.py",
+    "clean": "terraform -chdir=lab-source destroy -auto-approve && powershell -File residual-checks.ps1"
+  },
+  "results": {
+    "public_tests": { "passed": 10, "failed": 0, "report": "tests/business-tests.xml" },
+    "runtime_seconds": 120,
+    "peak_memory_mb": 256,
+    "output_hashes": {
+      "attack-path.json": "02ec6dc968401cff3c243224909a25f584796e87696e10930d8a3c94d3b89de3",
+      "cloudtrail-events.json": "3935b26c0435b59b66951d01b9f22d31f9f433cb64589293146d1d681dbf465c",
+      "residual-checks.json": "a1fd1027c6965925198e835687e1da00c7afa7e8abca4b2bfa63fbd2a7631500"
+    }
+  },
+  "inputs": [
+    "lab-source/terraform.tfvars",
+    "brief/public-tests.json"
+  ],
+  "outputs": [
+    "enumeration/permission-graph.json",
+    "attack-path.json",
+    "cloudtrail-events.json",
+    "residual-checks.json"
+  ],
+  "manual_preconditions": [
+    "AWS CLI profile ubi-lab configured with richard-lab-admin credentials",
+    "CloudTrail enabled in lab account before terraform apply",
+    "Root MFA enabled on lab account"
+  ],
+  "known_limitations": []
+}
+

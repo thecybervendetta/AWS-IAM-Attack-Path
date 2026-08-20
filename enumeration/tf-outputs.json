@@ -1,0 +1,28 @@
+﻿{
+  "bucket_name": {
+    "sensitive": true,
+    "type": "string",
+    "value": "netforge-[REDACTED_MARKER]-271d7c92"
+  },
+  "entry_role_arn": {
+    "sensitive": false,
+    "type": "string",
+    "value": "arn:aws:iam::[REDACTED_ACCOUNT]:role/[REDACTED_MARKER]-entry"
+  },
+  "execution_role": {
+    "sensitive": true,
+    "type": "string",
+    "value": "arn:aws:iam::[REDACTED_ACCOUNT]:role/[REDACTED_MARKER]-lambda-reader"
+  },
+  "range_prefix": {
+    "sensitive": false,
+    "type": "string",
+    "value": "[REDACTED_MARKER]"
+  },
+  "region": {
+    "sensitive": false,
+    "type": "string",
+    "value": "us-east-1"
+  }
+}
+
